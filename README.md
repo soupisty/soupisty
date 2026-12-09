@@ -1,10 +1,21 @@
-- 👋 Hi, I’m @soupisty
-- 👀 I’m interested in coding, AI development
-- 🌱 I’m currently learning C and Python
-- 💞️ I’m looking to collaborate on :/
-- 📫 How to reach me ticicard.com/pilot
+# hey, i'm soupisty.
 
-<!---
-soupisty/soupisty is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+electrical & electronics engineering student who enjoys building things and figuring out how they work.
+
+interested in pretty much everything tech-related — software, mobile apps, AI, embedded systems, electronics and whatever catches my curiosity.
+
+### currently into
+- building software and mobile applications
+- experimenting with AI and machine learning
+- backend development, APIs and automation
+- embedded systems and hardware projects
+- exploring new tools, technologies and ideas
+
+### tools & technologies
+`Python` `C/C++` `Git` `GitHub` `STM32` `REST APIs`
+
+always learning, occasionally breaking things, usually figuring them out.
+
+---
+
+*curious by default.*
