@@ -1,20 +1,13 @@
-# hey, i'm soupisty.
+electrical & electronics engineering student with a multidisciplinary approach to technology.
 
-electrical & electronics engineering student who enjoys building things and figuring out how they work.
+working across software, electronics, robotics and intelligent systems — from hardware to abstraction.
 
-interested in pretty much everything tech-related — software, mobile apps, AI, embedded systems, electronics and whatever catches my curiosity.
+### focus areas
 
-### currently into
-- building software and mobile applications
-- experimenting with AI and machine learning
-- backend development, APIs and automation
-- embedded systems and hardware projects
-- exploring new tools, technologies and ideas
-
-### tools & technologies
-`Python` `C/C++` `Git` `GitHub` `STM32` `REST APIs`
-
-always learning, occasionally breaking things, usually figuring them out.
+- software & systems engineering
+- electronics & embedded systems
+- robotics & autonomous systems
+- artificial intelligence & automation
 
 ---
 
